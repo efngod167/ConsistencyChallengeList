@@ -10,5 +10,11 @@
     "version": "2.2",
 	"CBF": "No",
     "records": [
+		{
+			"user": "monsterd",
+			"link": "https://www.youtube.com/watch?v=zxxfBbQJnS8",
+			"hz": "120",
+			"percent": 100
+		}
 ]
 }
