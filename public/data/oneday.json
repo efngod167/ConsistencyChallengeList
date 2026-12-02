@@ -27,6 +27,12 @@
             "link": "https://www.youtube.com/watch?v=vCsTaFOeIWg",
             "hz": "140",
             "percent": 100
-        }
+        },
+        {
+            "user": "bananas",
+            "link": "https://media.discordapp.net/attachments/1577580526926172284/1577580583654133830/MedalTVGeometryDash20261202015945109-trim-1796194830239.mp4?ex=6b1113e9&is=6b0fc269&hm=294168ba38bbeb482eb1dc2bc556b7cad2dfb5cd02f980e69944eb26ba931399&",
+            "hz": "140",
+            "percent": 100
+        }    
 ]
 }
