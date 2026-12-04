@@ -10,6 +10,30 @@
     "version": "2.2",
 	"CBF": "No",
     "records": [
+		 {
+     		"user": "liti1113",
+     		"link": "https://youtu.be/PbUf7y-bcQc",
+     		"hz": "240",
+     		"percent": 100
+		},
+		{	
+			"user": "pixelfactorial",
+    		"link": "https://youtu.be/pB8nUcOgLLw",
+    		 "hz": "240",
+    		"percent": 100
+    	},
+		{
+			"user": "galbeni7",
+			"link": "https://www.youtube.com/watch?v=q0FgKZrVMO0",
+			"hz": "240",
+			"percent": 100
+		},
+		{
+			"user": "INITIAL",
+			"link": "https://www.youtube.com/watch?v=UtxBLMS2-a8",
+			"hz": "240",
+			"percent": 100
+		},
 		{
 			"user": "PengusP",
 			"link": "https://discord.com/channels/1342438507527802901/1570167030949089340/1570167030949089340",
