@@ -10,5 +10,11 @@
 "fps": "240",
 "CBF": "Yes",
     "records": [
+        {
+            "user": "JayGol",
+            "link": "https://medal.tv/games/geometry-dash/clips/o3LUjF5AULmmtITCn?invite=cr-MSxHWGMsNTc1MDM1OTI1",
+            "hz": "CBF",
+            "percent": 100
+        }
 ]
 }
