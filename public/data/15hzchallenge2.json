@@ -10,5 +10,11 @@
     "version": "Any",
       "CBF": "No",
     "records": [
+        {
+			"user": "StumbonGD",
+			"link": "https://youtu.be/G8MaNzfuUXc",
+			"hz": "60",
+			"percent": 100
+		}
 ]
 }
