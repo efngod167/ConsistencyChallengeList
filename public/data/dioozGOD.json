@@ -10,5 +10,11 @@
     "version": "2.2",
 	"CBF": "No",
     "records": [
-]
+		{
+			"user": "FoldedZero",
+			"link": "https://youtu.be/2qaGqtMSCqc?si=kf-6_RNEn-vMyU_P",
+			"hz": "240",
+			"percent": 100
+		}
+    ]
 }
