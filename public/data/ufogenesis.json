@@ -152,6 +152,12 @@
 		    "link": "https://youtube.com/clip/Ugkx-M3s7ICFbRPI4sjjQYGvdCesiSczJzek?si=umD_wUuJacf_uf44",
 		    "hz": "240",
 		    "percent": 100
-	    }
+	    },
+		{
+			"user": "FoldedZero",
+			"link": "https://youtu.be/5W52BWBC_L8",
+			"hz": "CBF",
+			"percent": 100
+		}
     ]
 }
