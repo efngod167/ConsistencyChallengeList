@@ -10,5 +10,11 @@
     "version": "2.2",
 	"CBF": "Yes",
     "records": [
+		{
+			"user": "JayGol",
+			"link": "https://medal.tv/games/geometry-dash/clips/o7xtp84W0Jfr8clA6?invite=cr-MSxvZzUsNTc1MDM1OTI1",
+			"hz": "CBF",
+			"percent": 100
+		}
 ]
 }
