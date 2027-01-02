@@ -1,0 +1,19 @@
+{
+    "id": 145285601,
+    "name": "Folk Valley",
+    "author": "OktrndaALT",
+    "creators": ["Something"],
+    "verifier": "Something",
+    "verification": "https://youtu.be/3hGKE2yDH1A",
+    "percentToQualify": "100",
+    "fps": "240", 
+    "cbf": "Yes",
+    "records": [
+        {
+            "user": "ImSaturnN",
+            "link": "https://discord.com/channels/1563139283726893109/1564416428076040213/1564416428076040213",
+            "hz": "CBF",
+            "percent": 100
+        }
+    ]
+}
